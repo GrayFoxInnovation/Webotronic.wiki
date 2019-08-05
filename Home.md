@@ -1,4 +1,4 @@
-
+![fox-black-and-white-clipart-48](https://user-images.githubusercontent.com/53321498/62433371-86ad3400-b777-11e9-932e-f4144ef913f3.gif)
 
 Welcome to the Webotronic wiki!
 
